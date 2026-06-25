@@ -1,0 +1,26 @@
+*.iml
+.gradle
+/build
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android Studio / Gradle generated files
+**/build/
+.gradle-local/
+
+# Firebase / service credentials - keep real keys private
+app/google-services.json
+app/src/main/assets/service_account.json
+*.jks
+*.keystore
+keystore.properties
